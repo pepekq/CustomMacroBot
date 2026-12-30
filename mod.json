@@ -1,0 +1,15 @@
+{
+	"geode": "v5.0.0",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081"
+	},
+	"id": "custom.macrobot",
+	"name": "Custom MacroBot",
+	"version": "v1.0.0",
+	"developer": "CustomDev",
+	"description": "Макро-бот с записью в практике, кликботом из ZIP и настройкой следа волны",
+	"dependencies": {
+		"geode.node-ids": ">=v1.22.0"
+	}
+}
